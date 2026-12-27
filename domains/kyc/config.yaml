@@ -1,0 +1,8 @@
+name: kyc
+display_name: Know Your Customer
+description: Regulatory circulars and internal policy comparison for KYC.
+paths:
+  manifest: manifest.csv
+  graph: graph.yaml
+  policy: policies/policy.md
+  ground_truth: ground_truth/candidates.csv

@@ -1,0 +1,8 @@
+name: payment_auth
+display_name: Payment Authorization
+description: Regulatory circulars and internal policy comparison for payment authorization.
+paths:
+  manifest: manifest.csv
+  graph: graph.yaml
+  policy: policies/policy.md
+  ground_truth: ground_truth/candidates.csv
